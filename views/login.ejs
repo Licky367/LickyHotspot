@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WiFi Login</title>
+</head>
+<body>
+
+  <h2>Welcome to Electro-Aid Technologies</h2>
+
+  <form action="/api/voucher/use" method="POST">
+    <input name="code" placeholder="Enter Voucher Code" required />
+    <input name="mac" placeholder="Device MAC Address" required />
+    <button type="submit">Connect</button>
+  </form>
+
+  <hr>
+
+  <h3>OR Pay via M-Pesa</h3>
+
+  <form action="/api/payment/pay" method="POST">
+    <input name="phone" placeholder="Phone Number" required />
+    <input name="amount" value="10" />
+    <button type="submit">Pay & Connect</button>
+  </form>
+
+</body>
+</html>
